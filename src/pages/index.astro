@@ -1,11 +1,159 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
+import Layout from "../layouts/Layout.astro";
+import Electricidad from "../assets/iconos/electricidad.png";
+import Fuego from "../assets/iconos/fueguitofuegote.png";
+import Hueso from "../assets/iconos/huesoroto.png";
+import Inconsciente from "../assets/iconos/inconsciente.png";
+import Salud from "../assets/iconos/salud.png";
+import Sismo from "../assets/iconos/sismo.png";
+
+import Icono from "../assets/iconos/icono.png";
+
+//incendio
+import Incendio1 from "../assets/incendio/1.jpg";
+import Incendio2 from "../assets/incendio/2.jpg";
+import Incendio3 from "../assets/incendio/3.jpg";
 
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
-<Layout>
-	<Welcome />
+<Layout class="">
+	<div class="h-screen flex flex-col flex-nowrap">
+		<nav class="bg-cyan-800 p-2 border border-b-3 border-black text-white">
+			<ul class="flex gap-5 flex-nowrap items-center p-0.5">
+				<li class="outline-4 outline-amber-300 rounded-full">
+					<a href="">
+						<img width="70" src={Icono.src} alt="">
+					</a>
+				</li>
+				<li class="bg-[#192945] border-9 outline-4 outline-amber-300 border-[#192945] rounded-full">
+					<a href="" class="">
+						<img  width="50" class="" src={Electricidad.src} alt="">
+					</a>
+				</li>
+				<li class="bg-[#192945] border-9 outline-4 outline-amber-300 border-[#192945] rounded-full">
+					<a href="" class="">
+						<img  width="50" class="" src={Fuego.src} alt="">
+					</a>
+				</li>
+				<li class="bg-[#192945] border-9 outline-4 outline-amber-300 border-[#192945] rounded-full">
+					<a href="" class="">
+						<img  width="50" class="" src={Hueso.src} alt="">
+					</a>
+				</li>
+								<li class="bg-[#192945] border-9 outline-4 outline-amber-300 border-[#192945] rounded-full">
+					<a href="" class="">
+						<img  width="50" class="" src={Inconsciente.src} alt="">
+					</a>
+				</li>
+				<li class="bg-[#192945] border-9 outline-4 outline-amber-300 border-[#192945] rounded-full">
+					<a href="" class="">
+						<img  width="50" class="" src={Sismo.src} alt="">
+					</a>
+				</li>
+				<li class="bg-[#192945] border-9 outline-4 outline-amber-300 border-[#192945] rounded-full">
+					<a href="" class="">
+						<img  width="50" class="" src={Salud.src} alt="">
+					</a>
+				</li>
+				<!-- <li>
+					<a href="">
+						<img src={Fuego.src} alt="">
+					</a>
+				</li> -->
+
+			</ul>
+		</nav>
+		<main
+			class="flex flex-col md:flex-row flex-nowrap grow p-10 gap-10 bg-plaza"
+		>
+			<div class="p-10 bg-cyan-200 border-3 h-90 md:w-150 border-black">
+				<h1 class="text-2xl font-bold">Numeros</h1>
+				<ul>
+
+					<li><b>Central de Emergencia Policial:</b> 105</li>
+					<li><b>Bomberos – Central de Emergencias:</b> 116</li>
+					<li><b>Robo de Vehículos – DIROVE:</b> 328-0207/ 328-0351</li>
+					<li><b>UDE (Desactivación de Explosivos):</b> 481-2901/ 481-5118</li>
+					<li><b>Cruz Roja Perú:</b> 265-8783</li>
+				</ul>
+			</div>
+			<div>
+				<div class="carousel border-3 flex-5 border-black">
+					<div class="carousel-track">
+						<div class="slide active flex p-5">
+							<img
+								class="h-40 md:h-full cover rounded-3xl"
+								src={Incendio1.src}
+								alt=""
+							/>
+							<!-- <img
+								class="h-70 rounded-3xl"
+								src="https://media.falabella.com/falabellaPE/150137939_01/w=1500,h=1500,fit=cover"
+								alt=""
+							/> -->
+						</div>
+						<div class="slide">
+							<img
+								class="h-40 md:h-full rounded-3xl p-5"
+								src={Incendio2.src}
+								alt=""
+							/>
+							<!-- <img
+								class="h-70 rounded-3xl"
+								src="https://m.media-amazon.com/images/I/51kTHL4wYML._AC_UF350,350_QL80_.jpg"
+								alt=""
+							/> -->
+						</div>
+						<div class="slide">
+							<img
+								class="h-40 md:h-full  rounded-3xl p-5"
+								src={Incendio3.src}
+								alt=""
+							/>
+						</div>
+					</div>
+
+					<button
+						class="btn prev bg-cyan-800 border-3 border-black px-5 py-1 rounded-2xl"
+						>‹</button
+					>
+					<button
+						class="btn next bg-cyan-800 border-3 border-black px-5 py-1 rounded-2xl"
+						>›</button
+					>
+				</div>
+			</div>
+		</main>
+		<footer
+			class="bg-cyan-800 p-5 text-white border border-t-3 border-black"
+		>
+			<p>Creditos</p>
+		</footer>
+	</div>
+
+	<script>
+		const track =
+			document.querySelector<HTMLDivElement>(".carousel-track")!;
+		const slides = document.querySelectorAll(".slide")!;
+		const prevBtn = document.querySelector(".prev")!;
+		const nextBtn = document.querySelector(".next")!;
+
+		let index = 0;
+
+		function updateCarousel() {
+			track.style.transform = `translateX(-${index * 100}%)`;
+		}
+
+		nextBtn.addEventListener("click", () => {
+			index = (index + 1) % slides.length;
+			updateCarousel();
+		});
+
+		prevBtn.addEventListener("click", () => {
+			index = (index - 1 + slides.length) % slides.length;
+			updateCarousel();
+		});
+	</script>
 </Layout>
