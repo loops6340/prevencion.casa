@@ -14,8 +14,10 @@ import Incendio1 from "../assets/incendio/1.jpg";
 import Incendio2 from "../assets/incendio/2.jpg";
 import Incendio3 from "../assets/incendio/3.jpg";
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+
+
+//Hola
+
 ---
 
 <Layout class="">
@@ -83,7 +85,16 @@ import Incendio3 from "../assets/incendio/3.jpg";
 				<div class="carousel border-3 flex-5 border-black">
 					<div class="carousel-track">
 						<div class="slide active flex p-5">
+							<!-- <img id="myImg" src="img_snow.jpg" alt="Snow" style="width:100%;max-width:300px"> -->
+
+<!-- The Modal -->
+<div id="myModal" class="modal">
+  <span class="close">&times;</span>
+  <img class="modal-content" id="img01">
+  <div id="caption"></div>
+</div>
 							<img
+							id="myImg"
 								class="h-40 md:h-full cover rounded-3xl"
 								src={Incendio1.src}
 								alt=""
@@ -155,5 +166,31 @@ import Incendio3 from "../assets/incendio/3.jpg";
 			index = (index - 1 + slides.length) % slides.length;
 			updateCarousel();
 		});
+
+
+
+var modal = document.getElementById("myModal")!;
+
+// Get the image and insert it inside the modal - use its "alt" text as a caption
+var img = document.querySelector<HTMLImageElement>("#myImg")!;
+var modalImg = document.querySelector<HTMLImageElement>("#img01")!;
+var captionText = document.getElementById("caption")!;
+img.onclick = function(){
+  modal.style.display = "block";
+  modalImg.src = img.src;
+  captionText.innerHTML = img.alt;
+}
+
+// Get the <span> element that closes the modal
+var span = document.getElementsByClassName("close")[0];
+
+// When the user clicks on <span> (x), close the modal
+	//@ts-ignore
+span.onclick = function() { 
+  modal.style.display = "none";
+}
+
+
+
 	</script>
 </Layout>
