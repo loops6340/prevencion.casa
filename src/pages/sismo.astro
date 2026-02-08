@@ -16,16 +16,30 @@ import Diapositiva from "../components/diapositiva.astro";
 //Hola
 ---
 
-<Layout buttons>
+<Layout buttons={false}>
     <Diapositiva
         titulo="CASO DE TEMBLOR/TERREMOTO"
         contenedores={[
             {
-                texto: "Lo primero que se tiene hacer es una exploración primaria: signos vitales, respiración y pulso ",
+                style: { fontSize: "10px" },
+                lista: [
+                    "DURANTE",
+                    "Mantener la calma y verificar la zona lo más rápido posible.",
+                    "Alejarse de ventanas, vidrios y objetos que puedan caer y/o causar daño.",
+                    "Agacharse, cubrirse y agarrarse de una mesa si está cerca o una pared estructural."
+                ],
                 imagen: "/diapositivas/16_1.png",
             },
             {
-                texto: "Deslizar una manta o ropa debajo del afectado para amortiguar los golpes.",
+                style: { fontSize: "10px" },
+                lista: [
+                    "DESPUES",
+                    "Evacuar con calma a una zona segura.",
+                    "Portar un kit de supervivencia, ",
+                    "Ayudar a heridos si se está en la posibilidad.",
+                    "Revisar fugas de gas o electricidad.",
+                    "Seguir instrucciones de las autoridades."
+                ],
                 imagen: "/diapositivas/16_2.png",
             },
         ]}

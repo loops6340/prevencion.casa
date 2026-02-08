@@ -22,11 +22,13 @@ import Diapositiva from "../components/diapositiva.astro";
         titulo="Persona desmayada/Inconsciente"
         contenedores={[
             {
+                style: {fontSize: "14px"},
                 texto: "Lo primero que se tiene hacer es una exploración primaria: signos vitales, respiración y pulso ",
                 imagen: "/diapositivas/10_1.png",
             },
             {
-                texto: "Deslizar una manta o ropa debajo del afectado para amortiguar los golpes.",
+                style: {fontSize: "14px"},
+                texto: "Despejar la zona hasta que sea segura, ponerla boca arriba y verificar si respira viendo su tórax o comprobando vía aereal",
                 imagen: "/diapositivas/10_2.png",
             },
         ]}
@@ -35,13 +37,17 @@ import Diapositiva from "../components/diapositiva.astro";
     </Diapositiva>
 
     <Diapositiva
-        titulo="SEXPLORACIÓN DEL FUNCIONAMIENTO CARDIACO"
+        titulo="EXPLORACIÓN DEL FUNCIONAMIENTO CARDIACO"
         contenedores={[
             {
+                                style: {fontSize: "14px"},
+
                 texto: "En estos casos siempre se explora el pulso en la arteria carótida ubicada en los laterales del cuello",
                 imagen: "/diapositivas/11_1.png",
             },
             {
+                                style: {fontSize: "14px"},
+
                 texto: "Verificar si tiene pulso, si es así, seguir por un minuto y verificar las cifras con el cuadro ",
                 imagen: "/diapositivas/11_2.png",
             },
@@ -54,11 +60,23 @@ import Diapositiva from "../components/diapositiva.astro";
         titulo="DESMAYO COMÚN (SÍNCOPE)"
         contenedores={[
             {
-                texto: "Levantar sus piernas unos 30 cm para mejorar el flujo sanguíneo al cerebro, aflojar ropa ajustada y verificar respiración y pulso, llama a emergencias.",
+                                style: {fontSize: "14px"},
+
+                lista: ["Levantar sus piernas unos 30 cm para mejorar el flujo sanguíneo al cerebro",
+                    "aflojar ropa ajustada y verificar respiración y pulso",
+                    "verificar respiración y pulso, llama a emergencias."
+                ],
+
                 imagen: "/diapositivas/12_1.png",
             },
             {
-                texto: "Si respira, levantarla despacio, no darle de ingerir nada hasta que este completamente consciente. Luego buscar atención médica para determinar la causa.",
+                style: {fontSize: "14px"},
+                lista: [
+                    "Si respira, levantarla despacio",
+                    "no darle de ingerir nada hasta que este completamente conscienteo",
+                    "verificar respiración y pulso, llama a emergencias.",
+                    "Luego buscar atención médica para determinar la causa."
+                ],
                 imagen: "/diapositivas/12_2.png",
             },
         ]}

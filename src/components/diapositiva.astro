@@ -1,7 +1,7 @@
 ---
 interface ContenedorDeImagen {
     texto?: string;
-    imagen: string;
+    imagen?: string;
     style?: any,
     lista?: string[];
 }
@@ -33,7 +33,7 @@ const { titulo, contenedores, extra, active } = Astro.props;
                 contenedores.map((contenedor) => (
                     <div class="flex flex-col gap-4 items-center mb-auto">
                         {contenedor.texto && <p class="text-[20px] justify-center md:px-18 break-all" style={contenedor.style}>{contenedor.texto}</p>}
-                        {contenedor.lista && contenedor.lista.length !== 0 && <ul class="break-all" style={contenedor.style}>{contenedor.lista!.map(li => <li>{li}</li>)}</ul>}
+                        {contenedor.lista && contenedor.lista.length !== 0 && <ul class="break-all" style={contenedor.style}>{contenedor.lista!.map(li => <li class="break-all">{li}</li>)}</ul>}
                         <img
                             class="md:h-50 md:w-auto w-40 cover rounded-3xl"
                             src={contenedor.imagen}
