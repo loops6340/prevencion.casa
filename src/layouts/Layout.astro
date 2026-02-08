@@ -1,5 +1,26 @@
 ---
 import "../styles/global.css";
+import Electricidad from "../assets/iconos/electricidad.png";
+import Fuego from "../assets/iconos/fueguitofuegote.png";
+import Hueso from "../assets/iconos/huesoroto.png";
+import Inconsciente from "../assets/iconos/inconsciente.png";
+import Salud from "../assets/iconos/salud.png";
+import Sismo from "../assets/iconos/sismo.png";
+
+import Icono from "../assets/iconos/icono.png";
+
+import Incendio1 from "../assets/incendio/1.jpg";
+import Incendio2 from "../assets/incendio/2.jpg";
+import Incendio3 from "../assets/incendio/3.jpg";
+import Diapositiva from "../components/diapositiva.astro";
+
+
+interface Props {
+	buttons: boolean;
+	className?: string;
+}
+
+const {buttons, className} = Astro.props;
 ---
 
 <!doctype html>
@@ -14,11 +35,146 @@ import "../styles/global.css";
 
 	</head>
 	<body>
-		<slot />
+	<div class="h-screen flex flex-col flex-nowrap">
+		<nav
+			class="bg-cyan-800 p-2 border border-b-3 md:overflow-hidden border-black text-white"
+		>
+			<ul class="flex gap-5 flex-nowrap items-center p-0.5">
+				<li class="outline-4 outline-amber-300 rounded-full">
+					<a href="/">
+						<img width="70" src={Icono.src} alt="" />
+					</a>
+				</li>
+				<li
+					class="bg-[#192945] hover:bg-cyan-900 border-9 outline-4 outline-amber-300 border-[#192945] hover:border-cyan-900 rounded-full"
+				>
+					<a href="/fuego" class="">
+						<img width="50" class="" src={Fuego.src} alt="" />
+					</a>
+				</li>
+
+				<li
+					class="bg-[#192945] border-9 outline-4 outline-amber-300 border-[#192945] rounded-full"
+				>
+					<a href="/salud" class="">
+						<img width="50" class="" src={Salud.src} alt="" />
+					</a>
+				</li>
+
+				<li
+					class="bg-[#192945] border-9 outline-4 outline-amber-300 border-[#192945] rounded-full"
+				>
+					<a href="/electricidad" class="">
+						<img
+							width="50"
+							class=""
+							src={Electricidad.src}
+							alt=""
+						/>
+					</a>
+				</li>
+			</ul>
+		</nav>
+		<main
+			class="flex flex-col md:flex-row flex-nowrap grow p-10 gap-10 bg-plaza"
+		>
+			<div
+				class="p-5 bg-cyan-200 border-3 h-90 md:w-100 hidden md:block border-black"
+			>
+				<h1 class="text-2xl font-bold">Numeros</h1>
+				<ul>
+					<li><b>Central de Emergencia Policial:</b> 105</li>
+					<li><b>Bomberos – Central de Emergencias:</b> 116</li>
+					<li>
+						<b>Robo de Vehículos – DIROVE:</b> 328-0207/ 328-0351
+					</li>
+					<li>
+						<b>UDE (Desactivación de Explosivos):</b> 481-2901/ 481-5118
+					</li>
+					<li><b>Cruz Roja Perú:</b> 265-8783</li>
+				</ul>
+			</div>
+			<div class:list={className}>
+				<div
+					class="carousel border-3 h-full md:h-102.5 flex-5 border-black"
+				>
+					<div class="carousel-track" class:list={className}>
+						<!-- 
+<div id="myModal" class="modal">
+  <span class="close">&times;</span>
+  <img class="modal-content" id="img01">
+</div> -->
+
+					<slot></slot>
+				</div>
+
+					{buttons && (<button
+						class="btn prev bg-cyan-800 border-3 border-black px-5 py-1 rounded-2xl md:top-[50%] bottom-1 md:bottom-auto opacity-50 md:opacity-100"
+						>‹</button
+					>
+					<button
+						class="btn next bg-cyan-800 border-3 border-black px-5 py-1 rounded-2xl md:top-[50%] bottom-1 md:bottom-auto opacity-50 md:opacity-100"
+						>›</button
+					>)}
+
+			
+			</div>
+		</main>
+		<footer
+			class="bg-cyan-800 p-5 text-white border border-t-3 border-black"
+		>
+			<p>Creditos</p>
+		</footer>
+	</div>
+
 
 	</body>
 </html>
+	
+	<script>
+		const track =
+			document.querySelector<HTMLDivElement>(".carousel-track")!;
+		const slides = document.querySelectorAll(".slide")!;
+		const prevBtn = document.querySelector(".prev")!;
+		const nextBtn = document.querySelector(".next")!;
 
+		let index = 0;
+
+		function updateCarousel() {
+			track.style.transform = `translateX(-${index * 100}%)`;
+		}
+
+		nextBtn.addEventListener("click", () => {
+			index = (index + 1) % slides.length;
+			updateCarousel();
+		});
+
+		prevBtn.addEventListener("click", () => {
+			index = (index - 1 + slides.length) % slides.length;
+			updateCarousel();
+		});
+
+		var modal = document.getElementById("myModal")!;
+
+		// Get the image and insert it inside the modal - use its "alt" text as a caption
+		var img = document.querySelector<HTMLImageElement>("#myImg")!;
+		var modalImg = document.querySelector<HTMLImageElement>("#img01")!;
+		var captionText = document.getElementById("caption")!;
+		img.onclick = function () {
+			modal.style.display = "block";
+			modalImg.src = img.src;
+			captionText.innerHTML = img.alt;
+		};
+
+		// Get the <span> element that closes the modal
+		var span = document.getElementsByClassName("close")[0];
+
+		// When the user clicks on <span> (x), close the modal
+		//@ts-ignore
+		span.onclick = function () {
+			modal.style.display = "none";
+		};
+	</script>
 <style>
 	html,
 	body {

@@ -1,0 +1,65 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Electricidad from "../assets/iconos/electricidad.png";
+import Fuego from "../assets/iconos/fueguitofuegote.png";
+import Hueso from "../assets/iconos/huesoroto.png";
+import Inconsciente from "../assets/iconos/inconsciente.png";
+import Salud from "../assets/iconos/salud.png";
+import Sismo from "../assets/iconos/sismo.png";
+
+import Icono from "../assets/iconos/icono.png";
+
+//incendio
+import Incendio1 from "../assets/incendio/1.jpg";
+import Incendio2 from "../assets/incendio/2.jpg";
+import Incendio3 from "../assets/incendio/3.jpg";
+import Diapositiva from "../components/diapositiva.astro";
+//Hola
+---
+
+<Layout buttons>
+    <Diapositiva
+        titulo="CASO DE EPILEPSIA"
+        contenedores={[
+            {
+                texto: "Despejar el entorno de cualquier objeto que pueda herir al enfermo.",
+                imagen: "/diapositivas/4_1.png",
+            },
+            {
+                texto: "Deslizar una manta o ropa debajo del afectado para amortiguar los golpes.",
+                imagen: "/diapositivas/4_2.png",
+            },
+        ]}
+    >
+
+    </Diapositiva>
+
+    <Diapositiva
+        titulo="Si el afectado sigue en la misma condición"
+        contenedores={[
+            {
+                texto: "No intentar sujetar o inmovilizar al paciente",
+                imagen: "/diapositivas/5_1.png",
+            },
+            {
+                texto: "No forzar la introducción de objetos en la boca de \nun paciente que se encuentra convulsionando.",
+                imagen: "/diapositivas/5_2.png",
+            },
+        ]}
+    >
+
+    </Diapositiva>
+
+    <Diapositiva
+        titulo=""
+        contenedores={[
+            {
+                imagen: "/diapositivas/6_1.png",
+            },
+            // {
+            //     texto: "Correr solo hará que el fuego arda más rápido",
+            //     imagen: "/diapositivas/3_2.png",
+            // },
+        ]}
+    />
+</Layout>

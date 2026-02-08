@@ -1,0 +1,70 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Electricidad from "../assets/iconos/electricidad.png";
+import Fuego from "../assets/iconos/fueguitofuegote.png";
+import Hueso from "../assets/iconos/huesoroto.png";
+import Inconsciente from "../assets/iconos/inconsciente.png";
+import Sismo from "../assets/iconos/sismo.png";
+
+import Icono from "../assets/iconos/icono.png";
+
+//incendio
+import Incendio1 from "../assets/incendio/1.jpg";
+import Incendio2 from "../assets/incendio/2.jpg";
+import Incendio3 from "../assets/incendio/3.jpg";
+import Diapositiva from "../components/diapositiva.astro";
+import Epilepsia from "../assets/iconos/epilepsia.png"
+---
+
+<Layout buttons={false} className="w-full">
+    <div
+        class="slide md:w-full  flex flex-nowrap "
+    >
+        <ul class="flex w-full p-5 items-center justify-center flex-col md:flex-row gap-5 m-2 md:m-5 my-auto list-none">
+
+            <li
+                class="bg-[#192945] list-none border-9 outline-4 outline-amber-300 border-[#192945] rounded-full"
+            >
+                <a href="/huesos-rotos" class="flex flex-col">
+                    <img width="50" class="" src={Hueso.src} alt="" />
+                </a>
+            </li>
+            <h2>Huesos rotos</h2>
+
+            <li
+
+                class="bg-[#192945] list-none border-9 outline-4 outline-amber-300 border-[#192945] rounded-full"
+            >
+                <a href="/epilepsia" class="">
+                    <img width="50" class="" src={Epilepsia.src} alt="" />
+                </a>
+            </li>
+            <h2>Epilepsia</h2>
+            <li
+                class="bg-[#192945] list-none border-9 outline-4 outline-amber-300 border-[#192945] rounded-full"
+            >
+                <a href="/persona-inconsciente" class="">
+                    <img width="50" class="" src={Inconsciente.src} alt="" />
+                </a>
+            </li>
+            <h2>Persona inconsciente</h2>
+        </ul>
+    </div>
+
+    <!-- <li class="bg-[#192945] border-9 outline-4 outline-amber-300 border-[#192945] rounded-full">
+					<a href="" class="">
+						<img  width="50" class="" src={Inconsciente.src} alt="">
+					</a>
+				</li> -->
+    <!-- <li class="bg-[#192945] border-9 outline-4 outline-amber-300 border-[#192945] rounded-full">
+					<a href="" class="">
+						<img  width="50" class="" src={Sismo.src} alt="">
+					</a>
+				</li> -->
+
+    <!-- <li>
+					<a href="">
+						<img src={Fuego.src} alt="">
+					</a>
+				</li> -->
+</Layout>

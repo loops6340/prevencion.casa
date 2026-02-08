@@ -1,0 +1,63 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Electricidad from "../assets/iconos/electricidad.png";
+import Hueso from "../assets/iconos/huesoroto.png";
+import Inconsciente from "../assets/iconos/inconsciente.png";
+import Salud from "../assets/iconos/salud.png";
+import Sismo from "../assets/iconos/sismo.png";
+
+import Icono from "../assets/iconos/icono.png";
+
+//incendio
+import Incendio1 from "../assets/incendio/1.jpg";
+import Incendio2 from "../assets/incendio/2.jpg";
+import Incendio3 from "../assets/incendio/3.jpg";
+import Diapositiva from "../components/diapositiva.astro";
+//Hola
+---
+
+<Layout buttons>
+	<Diapositiva
+		titulo="CASO DE INCENDIO"
+		contenedores={[
+			{
+				imagen: "/diapositivas/1_1.png",
+			},
+			{
+				imagen: "/diapositivas/1_2.png",
+			},
+		]}
+	>
+		Si debe escapar a través del humo, agáchese y pase por debajo hasta su
+		salida. Cierre las puertas detrás de usted.
+	</Diapositiva>
+
+	<Diapositiva
+		titulo="Si las llamas bloquean sus rutas de salida"
+		contenedores={[
+			{
+				imagen: "/diapositivas/2_1.png",
+			},
+			{
+				imagen: "/diapositivas/2_2.png",
+			},
+		]}
+	>
+		Permanezca en la habitación con las puertas cerradas, coloque una toalla
+		húmeda debajo de las puertas.
+	</Diapositiva>
+
+	<Diapositiva
+		titulo="Si las llamas bloquean sus rutas de salida"
+		contenedores={[
+			{
+				texto: "Tirate al suelo rodando de un lado a otro, cúbrete la cara si puedes",
+				imagen: "/diapositivas/3_1.png",
+			},
+			{
+				texto: "Correr solo hará que el fuego arda más rápido",
+				imagen: "/diapositivas/3_2.png",
+			},
+		]}
+	/>
+</Layout>

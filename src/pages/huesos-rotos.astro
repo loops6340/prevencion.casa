@@ -1,0 +1,146 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Electricidad from "../assets/iconos/electricidad.png";
+import Fuego from "../assets/iconos/fueguitofuegote.png";
+import Hueso from "../assets/iconos/huesoroto.png";
+import Inconsciente from "../assets/iconos/inconsciente.png";
+import Salud from "../assets/iconos/salud.png";
+import Sismo from "../assets/iconos/sismo.png";
+
+import Icono from "../assets/iconos/icono.png";
+
+//incendio
+import Incendio1 from "../assets/incendio/1.jpg";
+import Incendio2 from "../assets/incendio/2.jpg";
+import Incendio3 from "../assets/incendio/3.jpg";
+import Diapositiva from "../components/diapositiva.astro";
+//Hola
+
+---
+
+<Layout buttons>
+    <Diapositiva
+        titulo="Caso de traumatismos oseos"
+        contenedores={[
+            {
+                imagen: "/diapositivas/17_1.png",
+            },
+            {
+                imagen: "/diapositivas/17_2.png",
+            },
+        ]}
+    >
+        Los  traumatismos óseos se conforman por esguinces, luxaciones y fracturas.
+    </Diapositiva>
+
+    <Diapositiva
+        titulo="ESGUINCES"
+        contenedores={[
+            {
+                style: {fontSize: "14px", listStyle: "auto"},
+                lista: [
+                    "Aplicar frío local.",
+                    "Levantar la extremidad afectada.",
+                    "Mantener en reposo.",
+                    "Inmovilizar la articulación."
+                ],
+                imagen: "/diapositivas/18_1.png",
+            },
+            {
+                imagen: "/diapositivas/18_2.png",
+            },
+        ]}
+    >
+
+    </Diapositiva>
+
+        <Diapositiva
+        titulo="LUxaciones"
+        contenedores={[
+            {
+                style: {fontSize: "14px", listStyle: "auto"},
+                lista: [
+                    "Aplicar frío local.",
+                    "Inmovilizar en la posición en la que se encuentre.",
+                    "Nunca intentar reducir una luxación.",
+                ],
+                imagen: "/diapositivas/19_1.png",
+            },
+            {
+                imagen: "/diapositivas/19_2.png",
+            },
+        ]}
+    />
+
+
+
+        <Diapositiva
+        titulo="Como actuar ante una fractura"
+        contenedores={[
+            {
+                
+                style: {fontSize: "14px"},
+                lista: [
+                    "CERRADAS: el hueso se rompe, pero la piel que recubre queda intacta.",
+                    "ABIERTAS: la piel que recubre también se rompe, produciendo una herida cercana al punto de fractura."
+                ],
+                imagen: "/diapositivas/20_1.png",
+            },
+
+        ]}
+        >
+    Es la perdida de la continuidad del hueso, sus tipos son:
+    </Diapositiva>
+
+
+
+            <Diapositiva
+        titulo="Como actuar ante una fractura"
+        contenedores={[
+            {
+                style: {fontSize: "18px"},
+                lista: [
+                    "• No mover la extremidad.",
+                    "• Aplicar frío local.",
+                    "• Quitar anillos, relojes, etc. Todo lo que apriete.",
+                    "• Inmovilizar la articulación.",
+                    "• En fracturas abiertas, cubrir la herida con gasas estériles o trapos muy limpios y mejor humedecidos. ",
+                    "NO intentar introducir, el hueso dentro de la extremidad. Contener la posible hemorragia.",
+                    "• Observar color de los dedos de manos o pies y el pulso."
+
+                ],
+                imagen: "",
+            },
+            {
+              imagen: "/diapositivas/21_1.png",
+
+            }
+
+        ]}
+    />
+
+<!-- 
+
+
+        <Diapositiva
+        titulo="LUxaciones"
+        contenedores={[
+            {
+                texto: "Levantar sus piernas unos 30 cm para mejorar el flujo sanguíneo al cerebro, aflojar ropa ajustada y verificar respiración y pulso, llama a emergencias.",
+                imagen: "/diapositivas/20_1.png",
+            },
+
+        ]}
+    />
+
+            <Diapositiva
+        titulo="Como actuar ante una fractura"
+        contenedores={[
+            {
+                texto: "Levantar sus piernas unos 30 cm para mejorar el flujo sanguíneo al cerebro, aflojar ropa ajustada y verificar respiración y pulso, llama a emergencias.",
+                imagen: "/diapositivas/21_1.png",
+            },
+
+        ]}
+    /> -->
+</Layout>

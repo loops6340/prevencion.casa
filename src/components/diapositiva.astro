@@ -1,0 +1,56 @@
+---
+interface ContenedorDeImagen {
+    texto?: string;
+    imagen: string;
+    style?: any,
+    lista?: string[];
+}
+
+interface Props {
+    titulo: string;
+    contenedores: ContenedorDeImagen[];
+    extra?: string;
+    active?: boolean;
+}
+
+const { titulo, contenedores, extra, active } = Astro.props;
+---
+
+<div
+    class="slide md:max-w-[400px] flex flex-nowrap gap-3 flex-col overflow-auto md:overflow-hidden" class:list={active ? "active" : ""}
+>
+    <div class="m-2 md:m-5">
+        <h1 class="text-red-500 md:text-2xl text-[17px] break-all justify-center text-center">
+            {titulo}
+        </h1>
+        <p class="text-[18px] md:text-[26px] break-all max-w-170">
+            <slot />
+        </p>
+        <div
+            class="flex flex-col md:flex-row gap-5 p-5 items-center justify-center"
+        >
+            {
+                contenedores.map((contenedor) => (
+                    <div class="flex flex-col gap-4 items-center mb-auto">
+                        {contenedor.texto && <p class="text-[20px] justify-center md:px-18 break-all" style={contenedor.style}>{contenedor.texto}</p>}
+                        {contenedor.lista && contenedor.lista.length !== 0 && <ul class="break-all" style={contenedor.style}>{contenedor.lista!.map(li => <li>{li}</li>)}</ul>}
+                        <img
+                            class="md:h-50 md:w-auto w-40 cover rounded-3xl"
+                            src={contenedor.imagen}
+                            alt=""
+                        />
+                    </div>
+                ))
+            }
+            {
+                /* <img
+            id="myImg"
+            class="md:h-50 cover rounded-3xl"
+            src="/diapositivas/1_1.png"
+            alt=""
+        /> */
+            }
+            {/* <img class="md:h-50" src="/diapositivas/1_2.png" alt="" /> */}
+        </div>
+    </div>
+</div>

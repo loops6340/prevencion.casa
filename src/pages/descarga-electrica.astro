@@ -1,0 +1,64 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Electricidad from "../assets/iconos/electricidad.png";
+import Fuego from "../assets/iconos/fueguitofuegote.png";
+import Hueso from "../assets/iconos/huesoroto.png";
+import Inconsciente from "../assets/iconos/inconsciente.png";
+import Salud from "../assets/iconos/salud.png";
+import Sismo from "../assets/iconos/sismo.png";
+
+import Icono from "../assets/iconos/icono.png";
+
+//incendio
+import Incendio1 from "../assets/incendio/1.jpg";
+import Incendio2 from "../assets/incendio/2.jpg";
+import Incendio3 from "../assets/incendio/3.jpg";
+import Diapositiva from "../components/diapositiva.astro";
+//Hola
+---
+
+<Layout buttons>
+    <Diapositiva
+        titulo="CASO DE DESCARGA ELÉCTRICA"
+        contenedores={[
+            {
+                texto: "NO tocar directamente a la persona si aún está en contacto con la corriente..",
+                imagen: "/diapositivas/7_1.png",
+            },
+            {
+                texto: "Cortar la electricidad desde el interruptor general.",
+                imagen: "/diapositivas/7_2.png",
+            },
+        ]}
+    >
+        Contacto con cables pelados o instalaciones defectuosas
+    </Diapositiva>
+
+    <Diapositiva
+        titulo="SI sucede una tormenta eléctrica"
+        contenedores={[
+            {
+                texto: "Si fue alcanzado por un rayo, se puede tocar a la persona, y si no respira, inicie RCP mientras llega emergencias",
+                imagen: "/diapositivas/8_1.png",
+            },
+            {
+                texto: "Las quemaduras por rayo siempre requieren evaluación médica.",
+                imagen: "/diapositivas/8_2.png",
+            },
+        ]}
+    >
+
+    </Diapositiva>
+
+    <Diapositiva
+        titulo="EN EL MOMENTO APLICAR RCP"
+        contenedores={[
+            {
+                texto: "Coloca el talón de una mano en el centro del pecho (entre los pezones).",
+
+                imagen: "/diapositivas/9_1.png",
+            },
+
+        ]}
+    />
+</Layout>

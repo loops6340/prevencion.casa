@@ -1,0 +1,52 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Electricidad from "../assets/iconos/electricidad.png";
+import Fuego from "../assets/iconos/fueguitofuegote.png";
+import Hueso from "../assets/iconos/huesoroto.png";
+import Inconsciente from "../assets/iconos/inconsciente.png";
+import Salud from "../assets/iconos/salud.png";
+
+import Icono from "../assets/iconos/icono.png";
+
+//incendio
+import Incendio1 from "../assets/incendio/1.jpg";
+import Incendio2 from "../assets/incendio/2.jpg";
+import Incendio3 from "../assets/incendio/3.jpg";
+import Diapositiva from "../components/diapositiva.astro";
+//Hola
+---
+
+<Layout buttons>
+    <Diapositiva
+        titulo="CASO DE TEMBLOR/TERREMOTO"
+        contenedores={[
+            {
+                texto: "Lo primero que se tiene hacer es una exploración primaria: signos vitales, respiración y pulso ",
+                imagen: "/diapositivas/16_1.png",
+            },
+            {
+                texto: "Deslizar una manta o ropa debajo del afectado para amortiguar los golpes.",
+                imagen: "/diapositivas/16_2.png",
+            },
+        ]}
+    >
+
+    </Diapositiva>
+
+    <Diapositiva
+        titulo="SEXPLORACIÓN DEL FUNCIONAMIENTO CARDIACO"
+        contenedores={[
+            {
+                texto: "En estos casos siempre se explora el pulso en la arteria carótida ubicada en los laterales del cuello",
+                imagen: "/diapositivas/11_1.png",
+            },
+            {
+                texto: "Verificar si tiene pulso, si es así, seguir por un minuto y verificar las cifras con el cuadro ",
+                imagen: "/diapositivas/11_2.png",
+            },
+        ]}
+    >
+
+    </Diapositiva>
+
+</Layout>
