@@ -6,7 +6,12 @@ import Hueso from "../assets/iconos/huesoroto.png";
 import Inconsciente from "../assets/iconos/inconsciente.png";
 import Salud from "../assets/iconos/salud.png";
 import Sismo from "../assets/iconos/sismo.png";
+//@ts-ignore
+import { pwaAssetsHead } from 'virtual:pwa-assets/head'
 
+
+
+// replaced dynamically
 import Icono from "../assets/iconos/icono.png";
 
 import Incendio1 from "../assets/incendio/1.jpg";
@@ -21,6 +26,9 @@ interface Props {
 }
 
 const {buttons, className} = Astro.props;
+//@ts-ignore
+const buildDate = __DATE__
+
 ---
 
 <!doctype html>

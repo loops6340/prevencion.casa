@@ -9,8 +9,9 @@
   ],
   "compilerOptions": {
     "types": [
-      "vite-plugin-pwa/info.d.ts",
-      "vite-plugin-pwa/client.d.ts"
+      "astro/client",
+      "vite-plugin-pwa/vanillajs",
+      "vite-plugin-pwa/info"
     ]
   },
 }
