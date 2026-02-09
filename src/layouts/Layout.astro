@@ -28,10 +28,11 @@ const {buttons, className} = Astro.props;
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width" />
-		<!-- <link rel="icon" type="image/svg+xml" href="/favicon.svg" /> -->
-		<link rel="icon" href="../assets/iconos/icono.png" />
+		<link rel="icon" href="/public/favicon.ico" type="image/x-icon"/>
+
+		<link rel="shortcut icon" href="/public/favicon.ico" type="image/x-icon">
 		<meta name="generator" content={Astro.generator} />
-		<title>Prevencion.casa</title>
+		<title>Página de prevención</title>
 
 	</head>
 	<body>
@@ -97,7 +98,7 @@ const {buttons, className} = Astro.props;
 				<div
 					class="carousel border-3 h-full md:h-102.5 flex-5 border-black"
 				>
-					<div class="carousel-track" class:list={className}>
+					<div class="carousel-track bg-cyan-200" class:list={className}>
 						<!-- 
 <div id="myModal" class="modal">
   <span class="close">&times;</span>
@@ -143,23 +144,27 @@ const {buttons, className} = Astro.props;
 		function updateCarousel() {
 			track.style.transform = `translateX(-${index * 100}%)`;
 		}
-
+		if (nextBtn) {
 		nextBtn.addEventListener("click", () => {
 			index = (index + 1) % slides.length;
 			updateCarousel();
 		});
-
+	}
+	if (prevBtn) {
 		prevBtn.addEventListener("click", () => {
 			index = (index - 1 + slides.length) % slides.length;
 			updateCarousel();
 		});
+	}
+
 
 		var modal = document.getElementById("myModal")!;
 
-		// Get the image and insert it inside the modal - use its "alt" text as a caption
+
 		var img = document.querySelector<HTMLImageElement>("#myImg")!;
 		var modalImg = document.querySelector<HTMLImageElement>("#img01")!;
 		var captionText = document.getElementById("caption")!;
+				if (img && modalImg && captionText) {
 		img.onclick = function () {
 			modal.style.display = "block";
 			modalImg.src = img.src;
@@ -174,6 +179,8 @@ const {buttons, className} = Astro.props;
 		span.onclick = function () {
 			modal.style.display = "none";
 		};
+		}
+
 	</script>
 <style>
 	html,
