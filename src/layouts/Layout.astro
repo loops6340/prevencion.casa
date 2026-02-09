@@ -40,7 +40,9 @@ const {buttons, className} = Astro.props;
 		<link rel="shortcut icon" href="/public/favicon.ico" type="image/x-icon">
 		<meta name="generator" content={Astro.generator} />
 		<title>Página de prevención</title>
-		
+		    { pwaAssetsHead.links.map((link: any) => (
+        <link {...link} />
+    )) }
     { pwaInfo && <Fragment set:html={pwaInfo.webManifest.linkTag} /> }
 	    <script src="/src/pwa.ts"></script>
 	</head>
