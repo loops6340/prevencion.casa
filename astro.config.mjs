@@ -22,7 +22,7 @@ export default defineConfig({
       manifest: {
         name: 'Prevención',
         short_name: 'Prevención',
-        theme_color: '#ffffff',
+        theme_color: '#ffd257',
         icons: [
           {
             src: 'prev-192x192.png',
