@@ -37,16 +37,15 @@ const {buttons, className} = Astro.props;
 	<body>
 	<div class="h-screen flex flex-col flex-nowrap">
 		<nav
-			class="bg-cyan-800 p-2 border border-b-3 md:overflow-hidden border-black text-white"
+			class="bg-cyan-800 transition-[0.2s] hover:bg-cyan-950 p-2 border border-b-3 md:overflow-hidden border-black text-white"
 		>
-			<ul class="flex gap-5 flex-nowrap items-center p-0.5">
-				<li class="outline-4 outline-amber-300 rounded-full">
+			<ul class="flex gap-5 flex-nowrap items-center p-0.5 ">
+				<li class="transition-[0.2s] bg-[#192945] hover:bg-cyan-950 outline-4 outline-amber-300 hover:outline-amber-500 border-[#192945] hover:border-cyan-900 rounded-full">
 					<a href="/">
 						<img width="70" src={Icono.src} alt="" />
 					</a>
 				</li>
-				<li
-					class="bg-[#192945] hover:bg-cyan-900 border-9 outline-4 outline-amber-300 border-[#192945] hover:border-cyan-900 rounded-full"
+				<li class="transition-[0.2s] bg-[#192945] hover:bg-cyan-950 border-9 outline-4 outline-amber-300 border-[#192945] hover:border-cyan-900 rounded-full"
 				>
 					<a href="/fuego" class="">
 						<img width="50" class="" src={Fuego.src} alt="" />
@@ -54,7 +53,7 @@ const {buttons, className} = Astro.props;
 				</li>
 
 				<li
-					class="bg-[#192945] border-9 outline-4 outline-amber-300 border-[#192945] rounded-full"
+					class="transition-[0.2s] bg-[#192945] hover:bg-cyan-950 border-9 outline-4 outline-amber-300 border-[#192945] hover:border-cyan-900 rounded-full"
 				>
 					<a href="/salud" class="">
 						<img width="50" class="" src={Salud.src} alt="" />
@@ -62,7 +61,7 @@ const {buttons, className} = Astro.props;
 				</li>
 
 				<li
-					class="bg-[#192945] border-9 outline-4 outline-amber-300 border-[#192945] rounded-full"
+					class="transition-[0.2s] bg-[#192945] hover:bg-cyan-950 border-9 outline-4 outline-amber-300 border-[#192945] hover:border-cyan-900 rounded-full"
 				>
 					<a href="/electricidad" class="">
 						<img
@@ -79,7 +78,7 @@ const {buttons, className} = Astro.props;
 			class="flex flex-col md:flex-row flex-nowrap grow p-10 gap-10 bg-plaza"
 		>
 			<div
-				class="p-5 bg-cyan-200 border-3 h-90 md:w-100 hidden md:block border-black"
+				class="p-5 bg-cyan-200 hover:bg-cyan-300 transition-[0.2s] border-3 h-90 md:w-100 hidden md:block border-black"
 			>
 				<h1 class="text-2xl font-bold">Numeros</h1>
 				<ul>
@@ -121,9 +120,10 @@ const {buttons, className} = Astro.props;
 			</div>
 		</main>
 		<footer
-			class="bg-cyan-800 p-5 text-white border border-t-3 border-black"
+			class="flex transition-[0.2s] hover:bg-cyan-950  bg-cyan-800 items-center text-white border border-t-3 border-black"
 		>
-			<p>Creditos</p>
+			<p class="m-5">Creditos: Estudiantes UNPRG 2025-2</p>
+			<img src="/unprg-logo.png" class="ml-auto h-11 m-1 mr-5"  alt="">
 		</footer>
 	</div>
 

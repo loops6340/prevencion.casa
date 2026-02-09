@@ -17,20 +17,17 @@ import Diapositiva from "../components/diapositiva.astro";
 //Hola
 ---
 
-<Layout buttons>
+<Layout buttons={false}>
 	<Diapositiva
-		titulo="CASO DE INCENDIO"
+		titulo="Página de prevenciones"
 		contenedores={[
 			{
-				imagen: "/diapositivas/1_1.png",
+				imagen: "/qr.jpeg",
 			},
-			{
-				imagen: "/diapositivas/1_2.png",
-			},
+
 		]}
 	>
-		Si debe escapar a través del humo, agáchese y pase por debajo hasta su
-		salida. Cierre las puertas detrás de usted.
+		Código QR de la página
 	</Diapositiva>
 
 	<Diapositiva

@@ -22,10 +22,13 @@ import Diapositiva from "../components/diapositiva.astro";
         titulo="CASO DE EPILEPSIA"
         contenedores={[
             {
+                style: {fontSize: "14px"},
                 texto: "Despejar el entorno de cualquier objeto que pueda herir al enfermo.",
                 imagen: "/diapositivas/4_1.png",
             },
             {
+                                style: {fontSize: "14px"},
+
                 texto: "Deslizar una manta o ropa debajo del afectado para amortiguar los golpes.",
                 imagen: "/diapositivas/4_2.png",
             },
@@ -35,13 +38,16 @@ import Diapositiva from "../components/diapositiva.astro";
     </Diapositiva>
 
     <Diapositiva
-        titulo="Si el afectado sigue en la misma condición"
+        titulo="SI EL AFECTADO SIGUE EN LA MISMA CONDICIÓN"
         contenedores={[
             {
+                style: {fontSize: "16px"},
+
                 texto: "No intentar sujetar o inmovilizar al paciente",
                 imagen: "/diapositivas/5_1.png",
             },
-            {
+            {                style: {fontSize: "14px"},
+
                 texto: "No forzar la introducción de objetos en la boca de \nun paciente que se encuentra convulsionando.",
                 imagen: "/diapositivas/5_2.png",
             },
@@ -50,16 +56,5 @@ import Diapositiva from "../components/diapositiva.astro";
 
     </Diapositiva>
 
-    <Diapositiva
-        titulo=""
-        contenedores={[
-            {
-                imagen: "/diapositivas/6_1.png",
-            },
-            // {
-            //     texto: "Correr solo hará que el fuego arda más rápido",
-            //     imagen: "/diapositivas/3_2.png",
-            // },
-        ]}
-    />
+  
 </Layout>

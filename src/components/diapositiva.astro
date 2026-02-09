@@ -17,9 +17,9 @@ const { titulo, contenedores, extra, active } = Astro.props;
 ---
 
 <div
-    class="slide md:max-w-[400px] flex flex-nowrap gap-3 flex-col overflow-auto md:overflow-hidden" class:list={active ? "active" : ""}
+    class="slide bg-cyan-200 md:max-w-[400px] flex flex-nowrap gap-3 flex-col overflow-auto md:overflow-hidden" class:list={active ? "active" : ""}
 >
-    <div class="m-2 md:m-5">
+    <div class="m-2  md:m-5">
         <h1 class="text-red-500 md:text-2xl text-[17px] break-all justify-center text-center">
             {titulo}
         </h1>
